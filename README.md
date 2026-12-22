@@ -1,5 +1,8 @@
 # Bookstore
 
+![Python](https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-7C3AED?style=for-the-badge&logo=django&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-7C3AED?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-7C3AED?style=for-the-badge&logo=sqlite&logoColor=white)
+
+
 Projeto de estudo de uma API REST para cadastro de livros com Django e Django REST Framework. Esta versão apresenta uma implementação mais enxuta, centrada no recurso de livros.
 
 ## Recursos
