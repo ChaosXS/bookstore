@@ -14,7 +14,7 @@ Projeto de estudo de uma API REST para cadastro de livros com Django e Django RE
 Python, Django, Django REST Framework, SQLite e Poetry.
 
 ## Como executar
-Na branch padrão `feature/add-drf`, consulte as versões declaradas em `pyproject.toml`. Com Python e Poetry compatíveis, instale as dependências com `poetry install`, execute `poetry run python manage.py migrate` e depois `poetry run python manage.py runserver`.
+Na branch padrão `feature/add-drf`, consulte as versões declaradas em `pyproject.toml`. Com Python e Poetry compatíveis, instale as dependências com `poetry install --no-root`, execute `poetry run python manage.py migrate` e depois `poetry run python manage.py runserver`.
 
 A rota principal da API é `http://127.0.0.1:8000/api/v1/book/`.
 
@@ -24,4 +24,13 @@ A rota principal da API é `http://127.0.0.1:8000/api/v1/book/`.
 - `book/viewsets.py`: operações da API.
 - `bookstore/urls.py`: roteamento.
 
-Projeto educacional; o ambiente e as versões das dependências ainda precisam ser validados. Veja também a versão expandida [Bookstore API](https://github.com/ChaosXS/bookstore_clone).
+## Testes e validação
+Validado em 22/12/2026 com Python 3.14.11 e as dependências fixadas em `poetry.lock` (Django 6.1 e DRF 3.18.0). A verificação do Django, as migrações em banco de teste e os cinco testes de CRUD e validação passaram.
+
+```bash
+poetry run python manage.py check
+poetry run python manage.py makemigrations --check --dry-run
+poetry run python manage.py test
+```
+
+Projeto educacional; a API não possui autenticação e não deve ser publicada como serviço de produção sem configuração de segurança. Veja também a versão expandida [Bookstore API](https://github.com/ChaosXS/bookstore_clone).
